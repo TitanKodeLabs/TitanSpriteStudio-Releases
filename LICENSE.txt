@@ -1,0 +1,64 @@
+LICENCIA DE USO / SOFTWARE LICENSE
+Titan Sprite Studio 1.0.0
+Copyright © 2026 David Agudo · TitanKode Labs
+
+ESPAÑOL
+
+1. Alcance. Esta licencia se aplica al código propio de Titan Sprite Studio y
+   a los recursos sobre los que David Agudo, bajo la marca TitanKode Labs, tenga
+   derechos suficientes. El código fuente propio es privado. Los componentes
+   de terceros se rigen por sus respectivas licencias.
+
+2. Permiso. Puedes descargar, instalar y usar gratuitamente copias obtenidas
+   legítimamente, para fines personales o profesionales, sin límite temporal.
+   La aplicación se ofrece sin publicidad ni suscripciones.
+
+3. Distribución y marca. Esta licencia no autoriza la venta de la aplicación,
+   la redistribución de versiones modificadas de la aplicación, la suplantación
+   de autoría ni el uso no autorizado de la marca TitanKode Labs. No se concede
+   licencia para distribuir el código fuente propio. Puedes compartir el enlace
+   oficial de descarga.
+
+4. Derechos preservados. Nada en esta licencia reduce derechos irrenunciables
+   ni los permisos otorgados por licencias de terceros. En particular, puedes
+   copiar, modificar, sustituir y redistribuir bibliotecas de terceros en los
+   términos de sus licencias. Se permite la ingeniería inversa necesaria para
+   depurar modificaciones de esas bibliotecas y ejecutar la aplicación con
+   bibliotecas compatibles modificadas cuando la licencia aplicable lo permita
+   o exija. En caso de conflicto, prevalecen los permisos y condiciones de la
+   licencia del tercero respecto de ese componente.
+
+5. La aplicación se proporciona tal cual en la medida permitida por la ley.
+   Se conservan las garantías y responsabilidades que no puedan excluirse.
+   Contacto: titankodelabs@gmail.com.
+
+ENGLISH
+
+1. Scope. This license applies to Titan Sprite Studio's own code and to
+   assets for which David Agudo, under the TitanKode Labs brand, holds
+   sufficient rights. The application's own source code is private. Third-party
+   components are governed by their respective licenses.
+
+2. Permission. You may download, install and use lawfully obtained copies
+   free of charge for personal or professional purposes, without a time limit.
+   The application is offered without advertisements or subscriptions.
+
+3. Distribution and branding. This license does not authorize sale of the
+   application, redistribution of modified versions of the application,
+   misrepresentation of authorship, or unauthorized use of the TitanKode Labs
+   brand. It grants no license to distribute the application's own source code.
+   You may share the official download link.
+
+4. Preserved rights. Nothing in this license limits non-waivable rights or
+   permissions granted under third-party licenses. In particular, you may
+   copy, modify, replace and redistribute third-party libraries under their
+   license terms. Reverse engineering needed to debug modifications to those
+   libraries and running the application with compatible modified libraries
+   are permitted where required or allowed by the applicable license. In case
+   of conflict, the third-party license takes precedence for that component.
+
+5. The application is provided as is to the extent permitted by law. Any
+   warranty or liability that cannot lawfully be excluded remains unaffected.
+   Contact: titankodelabs@gmail.com.
+
+Licencia sin revisión jurídica / License without legal review.

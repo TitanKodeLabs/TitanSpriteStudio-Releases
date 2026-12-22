@@ -1,0 +1,999 @@
+{
+  "TitanSpriteStudio.exe": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "advapi32.dll": "Windows (verify in Sandbox)",
+      "comctl32.dll": "Windows (verify in Sandbox)",
+      "gdi32.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "user32.dll": "Windows (verify in Sandbox)"
+    }
+  },
+  "_internal/PIL/_avif.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-convert-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-time-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-utility-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PIL/_imaging.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-convert-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-environment-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-time-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-utility-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "gdi32.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "user32.dll": "Windows (verify in Sandbox)",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PIL/_imagingcms.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-filesystem-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-time-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "gdi32.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "user32.dll": "Windows (verify in Sandbox)",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PIL/_imagingft.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-convert-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-environment-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-utility-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PIL/_imagingtk.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-convert-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "psapi.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PIL/_webp.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-utility-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/QtCore.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "pyside6.abi3.dll": "_internal/pyside6.abi3.dll",
+      "python3.dll": "_internal/python3.dll",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "shiboken6.abi3.dll": "_internal/shiboken6.abi3.dll"
+    }
+  },
+  "_internal/PySide6/QtGui.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "pyside6.abi3.dll": "_internal/pyside6.abi3.dll",
+      "python3.dll": "_internal/python3.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "shiboken6.abi3.dll": "_internal/shiboken6.abi3.dll"
+    }
+  },
+  "_internal/PySide6/QtNetwork.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "pyside6.abi3.dll": "_internal/pyside6.abi3.dll",
+      "python3.dll": "_internal/python3.dll",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6network.dll": "_internal/qt6network.dll",
+      "shiboken6.abi3.dll": "_internal/shiboken6.abi3.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "vcruntime140_1.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/QtSvg.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "pyside6.abi3.dll": "_internal/pyside6.abi3.dll",
+      "python3.dll": "_internal/python3.dll",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "qt6svg.dll": "_internal/qt6svg.dll",
+      "shiboken6.abi3.dll": "_internal/shiboken6.abi3.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "vcruntime140_1.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/QtWidgets.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "pyside6.abi3.dll": "_internal/pyside6.abi3.dll",
+      "qt6widgets.dll": "_internal/qt6widgets.dll"
+    }
+  },
+  "_internal/PySide6/plugins/generic/qtuiotouchplugin.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "qt6network.dll": "_internal/qt6network.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/plugins/iconengines/qsvgicon.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "qt6svg.dll": "_internal/qt6svg.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/plugins/imageformats/qgif.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/plugins/imageformats/qicns.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/plugins/imageformats/qico.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/plugins/imageformats/qjpeg.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-environment-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/plugins/imageformats/qsvg.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "qt6svg.dll": "_internal/qt6svg.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/plugins/imageformats/qtga.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/plugins/imageformats/qtiff.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-convert-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-environment-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-time-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-utility-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/plugins/imageformats/qwbmp.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/plugins/imageformats/qwebp.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-utility-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/plugins/networkinformation/qnetworklistmanager.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-core-winrt-error-l1-1-1.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-core-winrt-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "ole32.dll": "Windows (verify in Sandbox)",
+      "oleaut32.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6network.dll": "_internal/qt6network.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "vcruntime140_1.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/plugins/platforms/qdirect2d.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "advapi32.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-core-winrt-error-l1-1-1.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-core-winrt-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-core-winrt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-shcore-scaling-l1-1-1.dll": "Windows (verify in Sandbox)",
+      "comdlg32.dll": "Windows (verify in Sandbox)",
+      "d2d1.dll": "Windows (verify in Sandbox)",
+      "d3d11.dll": "Windows (verify in Sandbox)",
+      "d3d9.dll": "Windows (verify in Sandbox)",
+      "dwmapi.dll": "Windows (verify in Sandbox)",
+      "dwrite.dll": "Windows (verify in Sandbox)",
+      "gdi32.dll": "Windows (verify in Sandbox)",
+      "imm32.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "mscms.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "ole32.dll": "Windows (verify in Sandbox)",
+      "oleaut32.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "setupapi.dll": "Windows (verify in Sandbox)",
+      "shell32.dll": "Windows (verify in Sandbox)",
+      "shlwapi.dll": "Windows (verify in Sandbox)",
+      "uiautomationcore.dll": "Windows (verify in Sandbox)",
+      "user32.dll": "Windows (verify in Sandbox)",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "vcruntime140_1.dll": "Microsoft Visual C++ Redistributable x64",
+      "version.dll": "Windows (verify in Sandbox)",
+      "winmm.dll": "Windows (verify in Sandbox)",
+      "wtsapi32.dll": "Windows (verify in Sandbox)"
+    }
+  },
+  "_internal/PySide6/plugins/platforms/qminimal.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/plugins/platforms/qoffscreen.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/plugins/platforms/qwindows.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "advapi32.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-core-winrt-error-l1-1-1.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-core-winrt-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-core-winrt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-shcore-scaling-l1-1-1.dll": "Windows (verify in Sandbox)",
+      "comdlg32.dll": "Windows (verify in Sandbox)",
+      "d3d9.dll": "Windows (verify in Sandbox)",
+      "dwmapi.dll": "Windows (verify in Sandbox)",
+      "gdi32.dll": "Windows (verify in Sandbox)",
+      "imm32.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "mscms.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "ole32.dll": "Windows (verify in Sandbox)",
+      "oleaut32.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "setupapi.dll": "Windows (verify in Sandbox)",
+      "shell32.dll": "Windows (verify in Sandbox)",
+      "shlwapi.dll": "Windows (verify in Sandbox)",
+      "uiautomationcore.dll": "Windows (verify in Sandbox)",
+      "user32.dll": "Windows (verify in Sandbox)",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "vcruntime140_1.dll": "Microsoft Visual C++ Redistributable x64",
+      "winmm.dll": "Windows (verify in Sandbox)",
+      "wtsapi32.dll": "Windows (verify in Sandbox)"
+    }
+  },
+  "_internal/PySide6/plugins/styles/qmodernwindowsstyle.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "dwmapi.dll": "Windows (verify in Sandbox)",
+      "gdi32.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "qt6widgets.dll": "_internal/qt6widgets.dll",
+      "user32.dll": "Windows (verify in Sandbox)",
+      "uxtheme.dll": "Windows (verify in Sandbox)",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/plugins/tls/qcertonlybackend.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6network.dll": "_internal/qt6network.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/PySide6/plugins/tls/qschannelbackend.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "bcrypt.dll": "Windows (verify in Sandbox)",
+      "crypt32.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "ncrypt.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6network.dll": "_internal/qt6network.dll",
+      "secur32.dll": "Windows (verify in Sandbox)",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/Qt6Core.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "advapi32.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-core-synch-l1-2-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-core-winrt-error-l1-1-1.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-core-winrt-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-environment-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-filesystem-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-time-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-utility-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "authz.dll": "Windows (verify in Sandbox)",
+      "icuuc.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "mpr.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "msvcp140_1.dll": "Microsoft Visual C++ Redistributable x64",
+      "netapi32.dll": "Windows (verify in Sandbox)",
+      "ntdll.dll": "Windows (verify in Sandbox)",
+      "ole32.dll": "Windows (verify in Sandbox)",
+      "oleaut32.dll": "Windows (verify in Sandbox)",
+      "shell32.dll": "Windows (verify in Sandbox)",
+      "user32.dll": "Windows (verify in Sandbox)",
+      "userenv.dll": "Windows (verify in Sandbox)",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "vcruntime140_1.dll": "Microsoft Visual C++ Redistributable x64",
+      "version.dll": "Windows (verify in Sandbox)",
+      "winmm.dll": "Windows (verify in Sandbox)",
+      "ws2_32.dll": "Windows (verify in Sandbox)"
+    }
+  },
+  "_internal/Qt6Gui.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-convert-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-environment-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-utility-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "d3d11.dll": "Windows (verify in Sandbox)",
+      "d3d12.dll": "Windows (verify in Sandbox)",
+      "dwrite.dll": "Windows (verify in Sandbox)",
+      "dxgi.dll": "Windows (verify in Sandbox)",
+      "gdi32.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "msvcp140_1.dll": "Microsoft Visual C++ Redistributable x64",
+      "msvcp140_2.dll": "Microsoft Visual C++ Redistributable x64",
+      "ole32.dll": "Windows (verify in Sandbox)",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "shell32.dll": "Windows (verify in Sandbox)",
+      "user32.dll": "Windows (verify in Sandbox)",
+      "uxtheme.dll": "Windows (verify in Sandbox)",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "vcruntime140_1.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/Qt6Network.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "advapi32.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "dnsapi.dll": "Windows (verify in Sandbox)",
+      "iphlpapi.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "msvcp140_1.dll": "Microsoft Visual C++ Redistributable x64",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "secur32.dll": "Windows (verify in Sandbox)",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "vcruntime140_1.dll": "Microsoft Visual C++ Redistributable x64",
+      "winhttp.dll": "Windows (verify in Sandbox)",
+      "ws2_32.dll": "Windows (verify in Sandbox)"
+    }
+  },
+  "_internal/Qt6Svg.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/Qt6Widgets.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "dwmapi.dll": "Windows (verify in Sandbox)",
+      "gdi32.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "msvcp140_1.dll": "Microsoft Visual C++ Redistributable x64",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "qt6gui.dll": "_internal/qt6gui.dll",
+      "user32.dll": "Windows (verify in Sandbox)",
+      "uxtheme.dll": "Windows (verify in Sandbox)",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "vcruntime140_1.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/_asyncio.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/_bz2.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/_ctypes.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "libffi-8.dll": "_internal/libffi-8.dll",
+      "ole32.dll": "Windows (verify in Sandbox)",
+      "oleaut32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/_decimal.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-convert-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-locale-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/_elementtree.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/_hashlib.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "libcrypto-3.dll": "_internal/libcrypto-3.dll",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/_lzma.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/_multiprocessing.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "ws2_32.dll": "Windows (verify in Sandbox)"
+    }
+  },
+  "_internal/_overlapped.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "ws2_32.dll": "Windows (verify in Sandbox)"
+    }
+  },
+  "_internal/_queue.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/_socket.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "iphlpapi.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "rpcrt4.dll": "Windows (verify in Sandbox)",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "ws2_32.dll": "Windows (verify in Sandbox)"
+    }
+  },
+  "_internal/_ssl.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "crypt32.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "libcrypto-3.dll": "_internal/libcrypto-3.dll",
+      "libssl-3.dll": "_internal/libssl-3.dll",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "ws2_32.dll": "Windows (verify in Sandbox)"
+    }
+  },
+  "_internal/_wmi.pyd": {
+    "DIRECTORY_ENTRY_DELAY_IMPORT": {
+      "ole32.dll": "Windows (verify in Sandbox)"
+    },
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "oleaut32.dll": "Windows (verify in Sandbox)",
+      "propsys.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "vcruntime140_1.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/libcrypto-3.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "advapi32.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-convert-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-environment-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-filesystem-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-time-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-utility-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "bcrypt.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "user32.dll": "Windows (verify in Sandbox)",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "ws2_32.dll": "Windows (verify in Sandbox)"
+    }
+  },
+  "_internal/libffi-8.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/libssl-3.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-convert-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-filesystem-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-time-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-utility-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "libcrypto-3.dll": "_internal/libcrypto-3.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/numpy.libs/libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-conio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-convert-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-environment-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-filesystem-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-locale-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-private-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-time-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-utility-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)"
+    }
+  },
+  "_internal/numpy/_core/_multiarray_tests.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-utility-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/numpy/_core/_multiarray_umath.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-convert-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-environment-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-locale-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-time-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-utility-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll": "_internal/numpy.libs/libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "vcruntime140_1.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/numpy/fft/_pocketfft_umath.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "vcruntime140_1.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/numpy/linalg/_umath_linalg.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll": "_internal/numpy.libs/libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/numpy/random/_bounded_integers.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/numpy/random/_common.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/numpy/random/_generator.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/numpy/random/_mt19937.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/numpy/random/_pcg64.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/numpy/random/_philox.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/numpy/random/_sfc64.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/numpy/random/bit_generator.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/numpy/random/mtrand.cp312-win_amd64.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/pyexpat.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-convert-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-environment-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-utility-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/pyside6.abi3.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "python3.dll": "_internal/python3.dll",
+      "qt6core.dll": "_internal/qt6core.dll",
+      "shiboken6.abi3.dll": "_internal/shiboken6.abi3.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "vcruntime140_1.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/python3.dll": {},
+  "_internal/python312.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "advapi32.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-core-path-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-conio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-convert-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-environment-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-filesystem-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-locale-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-process-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-time-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "bcrypt.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "version.dll": "Windows (verify in Sandbox)",
+      "ws2_32.dll": "Windows (verify in Sandbox)"
+    }
+  },
+  "_internal/select.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "ws2_32.dll": "Windows (verify in Sandbox)"
+    }
+  },
+  "_internal/shiboken6.abi3.dll": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-convert-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-environment-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-filesystem-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-math-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "msvcp140.dll": "Microsoft Visual C++ Redistributable x64",
+      "python3.dll": "_internal/python3.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "vcruntime140_1.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/shiboken6/Shiboken.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-heap-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python3.dll": "_internal/python3.dll",
+      "shiboken6.abi3.dll": "_internal/shiboken6.abi3.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64",
+      "vcruntime140_1.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  },
+  "_internal/unicodedata.pyd": {
+    "DIRECTORY_ENTRY_IMPORT": {
+      "api-ms-win-crt-runtime-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-stdio-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "api-ms-win-crt-string-l1-1-0.dll": "Windows (verify in Sandbox)",
+      "kernel32.dll": "Windows (verify in Sandbox)",
+      "python312.dll": "_internal/python312.dll",
+      "vcruntime140.dll": "Microsoft Visual C++ Redistributable x64"
+    }
+  }
+}
